@@ -45,6 +45,23 @@ Actions can be carried from meeting notes into a shared pool with: immediate pos
 
 ---
 
+### 📌 How it complements other tools
+
+| Capability | ✅ mu-meeting-flow | 📅 Calendar & scheduling tools | 📝 Minutes & transcription tools | 💬 General AI chat |
+|---|---|---|---|---|
+| Scope | One connected flow before, during, and after the meeting | Primarily scheduling and calendar events | Primarily post-meeting records | Individual tasks, one prompt at a time |
+| Availability & scheduling | ✅ Checks conflicts and recommends slots through a calendar adapter | ✅ Strong at this | ❌ Not provided | ⚠️ Requires manual context |
+| Pre-meeting materials | ✅ Creates an agenda or one-/six-page brief by meeting type | ❌ Not provided | ❌ Not provided | ⚠️ Can draft, without meeting context |
+| Live facilitation | ✅ Prompts for opening, reading, discussion, decisions, and close | ❌ Not provided | ❌ Usually records only | ⚠️ Available when prompted |
+| Minutes & outcomes | ✅ Extracts decisions, TODOs, and risks from real notes or transcripts | ❌ Not provided | ✅ Strong at minutes/transcripts | ⚠️ Requires pasted material |
+| TODO follow-through | ✅ Delivery, reminders, review, carry-forward, and evidence checks | ⚠️ Usually limited to calendar reminders | ⚠️ Usually ends with minutes | ❌ No ongoing follow-through |
+| Tool integration | ✅ Six optional adapters with manual fallback | N/A | N/A | N/A |
+| Getting started | ✅ Pure Markdown for compatible AI Agents | ⚠️ Needs a calendar service | ⚠️ Needs recording or transcription | ✅ Available immediately |
+
+> This Skill does not replace calendar, transcription, or document tools. It connects available tools and manual operations into one continuous meeting flow, while letting you keep or skip any external service.
+
+---
+
 ### 🚀 Workflows
 
 #### Pre-meeting Automation
