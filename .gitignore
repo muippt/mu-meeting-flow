@@ -1,0 +1,19 @@
+# Local adapter configuration (contains credentials)
+config/adapters.json
+
+# Environment files (may contain tokens and secrets)
+.env*
+
+# OS files
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+.vscode/
+
+# Keep the example config tracked
+!config/adapters.example.json
