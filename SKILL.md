@@ -10,8 +10,6 @@ tags: meeting,会议,流程编排,scheduler,agenda,minutes,todo,calendar,transcr
 
 # mu-meeting-flow — 会议全流程编排 Skill
 
-> 当前版本 v1.0.0，更新历史见 [references/CHANGELOG.md](references/CHANGELOG.md)
-
 ## 适配器架构
 
 本 Skill 通过**能力描述 + 接口约定 + 推荐工具 + 降级方案**对接外部服务，不写死任何特定工具。用户在 `config/adapters.json` 中声明自己的工具，Agent 按配置调用；未配置的模块自动降级为手动模式（Skill 给出操作指导，用户自行完成，流程不中断）。
